@@ -1,0 +1,15 @@
+.idea/*
+venv/*
+wandb/*
+loaded_models/*
+checkpoints/*
+data/*
+__pycache__/*
+
+# === training outputs ===
+*.png
+*.jpg
+*.jpeg
+
+results/
+outputs/
